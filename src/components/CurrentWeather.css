@@ -1,0 +1,127 @@
+.current-weather-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+}
+
+.cw-header {
+  margin-bottom: auto;
+}
+
+.location-wrapper {
+  justify-content: flex-start;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.location-icon {
+  color: var(--glow-2);
+  filter: drop-shadow(0 0 8px var(--glow-2));
+}
+
+.location-name {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.date-text {
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.cw-body {
+  margin-top: 40px;
+}
+
+.temp-section {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.main-weather-icon {
+  color: #fff;
+  filter: drop-shadow(0 0 20px rgba(255,255,255,0.4));
+}
+
+.temp-display {
+  display: flex;
+  flex-direction: column;
+}
+
+.temp-value {
+  font-size: 80px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -2px;
+  background: linear-gradient(to bottom, #ffffff 0%, #a1a1aa 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.weather-desc {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--glow-2);
+  margin-top: 4px;
+  text-transform: capitalize;
+}
+
+.details-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 1px solid var(--glass-border);
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.detail-icon {
+  color: var(--text-secondary);
+}
+
+.detail-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.detail-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.detail-value {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+@media screen and (max-width: 480px) {
+  .temp-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .details-section {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .detail-item {
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+  }
+}

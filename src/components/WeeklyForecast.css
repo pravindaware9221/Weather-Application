@@ -1,0 +1,74 @@
+.weekly-forecast-container {
+  padding: 24px 32px;
+}
+
+.weekly-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.weekly-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-radius: 20px;
+  background: transparent;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.weekly-item:hover {
+  background: rgba(255,255,255,0.03);
+  border-color: rgba(255,255,255,0.05);
+  transform: translateX(4px);
+}
+
+.weekly-day {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.weekly-condition {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.weekly-icon {
+  color: var(--glow-2);
+}
+
+.weekly-desc {
+  font-size: 14px;
+  color: var(--text-muted);
+  text-transform: capitalize;
+}
+
+.weekly-temps {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.temp-max {
+  color: var(--text-primary);
+}
+
+.temp-min {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+@media screen and (max-width: 600px) {
+  .weekly-desc {
+    display: none;
+  }
+}
