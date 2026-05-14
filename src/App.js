@@ -6,6 +6,7 @@ import {
   NavLink
 } from "react-router-dom";
 import { useState, useEffect } from "react";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 import Home from './pages/Home';
 
@@ -97,6 +98,7 @@ function App() {
         <RouterProvider router={router} />
       </div>
 
+      <SpeedInsights />
     </div>
   );
 }
