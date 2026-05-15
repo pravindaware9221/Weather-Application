@@ -17,11 +17,8 @@ const WeatherIcon = ({ code, size = 24, className = '' }) => {
   return <Sun {...iconProps} />;
 };
 
-const HourlyForecast = ({ hourly }) => {
+const HourlyForecast = ({ hourly , city}) => {
   if (!hourly || !hourly.time || !hourly.temperature_2m) return null;
-
-
-  const currentHour = new Date().getHours();
 
   const now = new Date();
   const currentIndex = hourly.time.findIndex(timeStr => {
@@ -37,6 +34,8 @@ const HourlyForecast = ({ hourly }) => {
 
   return (
     <div className="hourly-forecast-container glass-panel animate-slide-up stagger-1">
+      
+      <h2 className="city-name">{city}</h2>
       <h3 className="section-title">Today</h3>
       <div className="hourly-scroll-area">
         {next24Hours.map((hour, index) => (

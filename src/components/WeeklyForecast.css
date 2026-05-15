@@ -72,3 +72,100 @@
     display: none;
   }
 }
+
+/* =========================
+   TABLET RESPONSIVE CSS
+========================= */
+
+@media screen and (max-width: 768px){
+
+  .weekly-forecast-container{
+    padding: 20px 18px;
+  }
+
+  .weekly-list{
+    gap: 10px;
+  }
+
+  .weekly-item{
+    padding: 14px 16px;
+    border-radius: 16px;
+  }
+
+  .weekly-day{
+    font-size: 15px;
+  }
+
+  .weekly-condition{
+    gap: 10px;
+  }
+
+  .weekly-icon{
+    width: 20px;
+    height: 20px;
+  }
+
+  .weekly-desc{
+    font-size: 13px;
+  }
+
+  .weekly-temps{
+    gap: 12px;
+    font-size: 15px;
+  }
+
+}
+
+
+/* =========================
+   MOBILE PHONE CSS
+========================= */
+
+@media screen and (max-width: 480px){
+
+  .weekly-forecast-container{
+    padding: 16px 14px;
+    border-radius: 20px;
+  }
+
+  .weekly-list{
+    gap: 8px;
+  }
+
+  .weekly-item{
+    padding: 12px 14px;
+    border-radius: 14px;
+  }
+
+  .weekly-day{
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .weekly-condition{
+    gap: 8px;
+  }
+
+  .weekly-icon{
+    width: 18px;
+    height: 18px;
+  }
+
+  .weekly-desc{
+    display: none;
+  }
+
+  .weekly-temps{
+    gap: 10px;
+    font-size: 13px;
+  }
+
+  .temp-max{
+    font-weight: 700;
+  }
+
+  .temp-min{
+    font-size: 12px;
+  }
+
+}

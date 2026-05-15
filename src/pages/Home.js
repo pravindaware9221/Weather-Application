@@ -41,7 +41,7 @@ const Home = ({ defaultView = 'dashboard' }) => {
 
   useEffect(() => {
     // Default city on initial load
-    loadWeatherForCity('London');
+    loadWeatherForCity('Pune');
   }, []);
 
   const handleSearch = (cityName) => {
@@ -90,13 +90,14 @@ const Home = ({ defaultView = 'dashboard' }) => {
             
             {defaultView === 'hourly' && (
               <div className="full-width-column">
-                 <HourlyForecast hourly={weatherData.hourly} />
+                 <HourlyForecast hourly={weatherData.hourly} city={location?.name} />
               </div>
             )}
 
             {defaultView === 'weekly' && (
               <div className="full-width-column">
-                 <WeeklyForecast daily={weatherData.daily} />
+        
+              <WeeklyForecast daily={weatherData.daily} city={location?.name}/>
               </div>
             )}
           </div>

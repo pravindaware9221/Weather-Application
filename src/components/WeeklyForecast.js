@@ -18,7 +18,7 @@ const WeatherIcon = ({ code, size = 24, className = '' }) => {
   return <Sun {...iconProps} />;
 };
 
-const WeeklyForecast = ({ daily }) => {
+const WeeklyForecast = ({ daily , city}) => {
   if (!daily || !daily.time) return null;
 
   // We have up to 7 days of forecast.
@@ -33,6 +33,7 @@ const WeeklyForecast = ({ daily }) => {
 
   return (
     <div className="weekly-forecast-container glass-panel animate-slide-up stagger-2">
+      <h2 className="city-name">{city}</h2>
       <h3 className="section-title">7-Day Forecast</h3>
       <div className="weekly-list">
         {forecastDays.map((day, index) => {
